@@ -1,131 +1,5 @@
 [
   {
-    "objectID": "story_telling.html",
-    "href": "story_telling.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "story_telling.html#title-2-header",
-    "href": "story_telling.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Story Telling"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project2.html",
-    "href": "Story_Telling/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 2"
-    ]
-  },
-  {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
-  },
-  {
-    "objectID": "resume.html#currently",
-    "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
-  },
-  {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
-  },
-  {
-    "objectID": "resume.html#awards",
-    "href": "resume.html#awards",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France"
-  },
-  {
-    "objectID": "resume.html#publications",
-    "href": "resume.html#publications",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001"
-  },
-  {
-    "objectID": "resume.html#occupation",
-    "href": "resume.html#occupation",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
-  },
-  {
-    "objectID": "Machine_Learning/project3.html",
-    "href": "Machine_Learning/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Machine_Learning/project1.html",
-    "href": "Machine_Learning/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Machine Learning",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "full_stack.html",
-    "href": "full_stack.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "full_stack.html#title-2-header",
-    "href": "full_stack.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Full Stack"
-    ]
-  },
-  {
-    "objectID": "Full_Stack/project1.html",
-    "href": "Full_Stack/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Full Stack",
-      "Project 1"
-    ]
-  },
-  {
     "objectID": "competition.html",
     "href": "competition.html",
     "title": "about me",
@@ -145,17 +19,6 @@
     "crumbs": [
       "Competitions",
       "Competition"
-    ]
-  },
-  {
-    "objectID": "Competition/project2.html",
-    "href": "Competition/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Competitions",
-      "Project 2"
     ]
   },
   {
@@ -181,14 +44,191 @@
     ]
   },
   {
-    "objectID": "Cleansing_Exploration/project2.html",
-    "href": "Cleansing_Exploration/project2.html",
+    "objectID": "Full_Stack/project1.html",
+    "href": "Full_Stack/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Competition/project2.html",
+    "href": "Competition/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competitions",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project3.html",
+    "href": "Cleansing_Exploration/project3.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Data Exploration",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project1.html",
+    "href": "Cleansing_Exploration/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "ml.html",
+    "href": "ml.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Machine Learning"
+    ]
+  },
+  {
+    "objectID": "ml.html#title-2-header",
+    "href": "ml.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Machine Learning"
+    ]
+  },
+  {
+    "objectID": "Machine_Learning/project3.html",
+    "href": "Machine_Learning/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Machine_Learning/project1.html",
+    "href": "Machine_Learning/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Enoch Sam Effah’s Resume",
+    "section": "",
+    "text": "Data Science student at BYU-Idaho. ETL pipelines, SQL databases, and interactive dashboards.\n\nRexburg, ID | eff20002@byui.edu | LinkedIn | GitHub\n\n\n\nData Science student at BYU-Idaho with experience leading student leadership organizations at two universities, and building ETL pipelines, SQL databases, and interactive dashboards. Skilled in Python, SQL, and data visualization tools such as Power BI and Tableau.\n\n\n\nExpected Dec 2028 Brigham Young University – Idaho, Rexburg, ID\n\nBachelor of Science, Data Science\n\n\n\n\nJan 2026 - Present President, Student Leadership Council — BYU-Pathway Worldwide and BYU-Idaho, Rexburg, ID\n\nPartnered with the BYU-Pathway Worldwide executive council and Career Success office to establish the Student Leadership Council, serving a 70,000+ remote student population across multiple countries and time zones.\nCreated 8 academic associations supporting an initial population of about 4,000 remote students pursuing higher education.\nPreviously served as Assistant Director of Student Leadership at BYU-Idaho, representing student interests in meetings with university administrators and leading the student leadership council, as well as the student leadership ambassador group.\n\n[ADD DATES] Internship Processor — BYU-Idaho International Office, Rexburg, ID\n\n[ADD: what you actually do here — volume of internship applications handled per semester, the systems or databases you work in, any tracking or reporting you own]\n[ADD: a second bullet, ideally one with a number in it]\n\n\n\n\n\n\nPython | Apache Airflow | REST API | pandas\n\nBuilt an automated ETL pipeline that extracts US residential electricity price data from the EIA government API, transforms it with pandas, and schedules monthly execution via Apache Airflow.\nIdentified a 3.5x price gap between Hawaii (42.23 cents/kWh) and North Dakota (11.95 cents/kWh), surfacing which states would benefit most from alternative energy storage solutions.\nStored the API key outside of source code so credentials never enter version control.\n\n\n\n\nTableau\n\nDesigned and published a four-chart interactive dashboard analyzing $2.3M in retail sales across 4 regions and 3 product categories.\nSurfaced that Furniture generates $740K in sales but near-zero profit, and that the Central region carries the worst margin at 7.92% despite outselling the South.\n\n\n\n\nMySQL | Python | pandas | matplotlib\n\nPerformed advanced SQL analysis on a 9,994-row MySQL database using aggregations, HAVING filters, and GROUP BY queries, identifying $17,725 in losses across Furniture sub-categories.\nFound that the highest-spending customer ($25,043 in orders) generated a $1,980 net loss, showing that sales volume alone is a poor measure of customer value.\nConnected MySQL directly to Python for live querying, eliminating manual data exports; stored database credentials securely outside of source code.\n\n\n\n\nPython | pandas | matplotlib | seaborn\n\nAnalyzed 9,994 retail orders (2015–2018) to identify the drivers of profitability across categories, regions, and discount levels.\nShowed that orders discounted above 40% consistently lose money, and quantified the discount–profit relationship at a correlation of -0.22, indicating other factors are also at work.\n\n\n\n\n\nIn Progress Google Data Analytics Certificate — Coursera\n\nGoogle BigQuery, SQL, data processing\n\nSep 2025 Analyze Data to Answer Questions — Google / Coursera\n\n\n\nLanguages and Libraries: Python, pandas, polars, matplotlib, seaborn, SQL, R\nTools and Platforms: Apache Airflow, Tableau, Power BI, MySQL, Git, GitHub, Jupyter Notebook, VS Code\nConcepts: ETL Pipeline Development, Data Cleaning, Exploratory Data Analysis, REST API Integration, Data Visualization"
+  },
+  {
+    "objectID": "resume.html#professional-summary",
+    "href": "resume.html#professional-summary",
+    "title": "Enoch Sam Effah’s Resume",
+    "section": "",
+    "text": "Data Science student at BYU-Idaho with experience leading student leadership organizations at two universities, and building ETL pipelines, SQL databases, and interactive dashboards. Skilled in Python, SQL, and data visualization tools such as Power BI and Tableau."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Enoch Sam Effah’s Resume",
+    "section": "",
+    "text": "Expected Dec 2028 Brigham Young University – Idaho, Rexburg, ID\n\nBachelor of Science, Data Science"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Enoch Sam Effah’s Resume",
+    "section": "",
+    "text": "Jan 2026 - Present President, Student Leadership Council — BYU-Pathway Worldwide and BYU-Idaho, Rexburg, ID\n\nPartnered with the BYU-Pathway Worldwide executive council and Career Success office to establish the Student Leadership Council, serving a 70,000+ remote student population across multiple countries and time zones.\nCreated 8 academic associations supporting an initial population of about 4,000 remote students pursuing higher education.\nPreviously served as Assistant Director of Student Leadership at BYU-Idaho, representing student interests in meetings with university administrators and leading the student leadership council, as well as the student leadership ambassador group.\n\n[ADD DATES] Internship Processor — BYU-Idaho International Office, Rexburg, ID\n\n[ADD: what you actually do here — volume of internship applications handled per semester, the systems or databases you work in, any tracking or reporting you own]\n[ADD: a second bullet, ideally one with a number in it]"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Enoch Sam Effah’s Resume",
+    "section": "",
+    "text": "Python | Apache Airflow | REST API | pandas\n\nBuilt an automated ETL pipeline that extracts US residential electricity price data from the EIA government API, transforms it with pandas, and schedules monthly execution via Apache Airflow.\nIdentified a 3.5x price gap between Hawaii (42.23 cents/kWh) and North Dakota (11.95 cents/kWh), surfacing which states would benefit most from alternative energy storage solutions.\nStored the API key outside of source code so credentials never enter version control.\n\n\n\n\nTableau\n\nDesigned and published a four-chart interactive dashboard analyzing $2.3M in retail sales across 4 regions and 3 product categories.\nSurfaced that Furniture generates $740K in sales but near-zero profit, and that the Central region carries the worst margin at 7.92% despite outselling the South.\n\n\n\n\nMySQL | Python | pandas | matplotlib\n\nPerformed advanced SQL analysis on a 9,994-row MySQL database using aggregations, HAVING filters, and GROUP BY queries, identifying $17,725 in losses across Furniture sub-categories.\nFound that the highest-spending customer ($25,043 in orders) generated a $1,980 net loss, showing that sales volume alone is a poor measure of customer value.\nConnected MySQL directly to Python for live querying, eliminating manual data exports; stored database credentials securely outside of source code.\n\n\n\n\nPython | pandas | matplotlib | seaborn\n\nAnalyzed 9,994 retail orders (2015–2018) to identify the drivers of profitability across categories, regions, and discount levels.\nShowed that orders discounted above 40% consistently lose money, and quantified the discount–profit relationship at a correlation of -0.22, indicating other factors are also at work."
+  },
+  {
+    "objectID": "resume.html#certifications",
+    "href": "resume.html#certifications",
+    "title": "Enoch Sam Effah’s Resume",
+    "section": "",
+    "text": "In Progress Google Data Analytics Certificate — Coursera\n\nGoogle BigQuery, SQL, data processing\n\nSep 2025 Analyze Data to Answer Questions — Google / Coursera"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Enoch Sam Effah’s Resume",
+    "section": "",
+    "text": "Languages and Libraries: Python, pandas, polars, matplotlib, seaborn, SQL, R\nTools and Platforms: Apache Airflow, Tableau, Power BI, MySQL, Git, GitHub, Jupyter Notebook, VS Code\nConcepts: ETL Pipeline Development, Data Cleaning, Exploratory Data Analysis, REST API Integration, Data Visualization"
+  },
+  {
+    "objectID": "Story_Telling/project3.html",
+    "href": "Story_Telling/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html",
+    "href": "Story_Telling/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project2.html",
+    "href": "Story_Telling/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
       "Project 2"
+    ]
+  },
+  {
+    "objectID": "exploration.html",
+    "href": "exploration.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "exploration.html#title-2-header",
+    "href": "exploration.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
     ]
   },
   {
@@ -212,35 +252,65 @@
     ]
   },
   {
-    "objectID": "Cleansing_Exploration/project1.html",
-    "href": "Cleansing_Exploration/project1.html",
+    "objectID": "Machine_Learning/project2.html",
+    "href": "Machine_Learning/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a Data Science student at Brigham Young University–Idaho, working toward a career in data engineering. Most of what I build sits on the pipeline side of data work: pulling data out of APIs and databases, cleaning it, and getting it somewhere a decision can actually be made from it.\nAlongside school I serve as President of the Student Leadership Council for BYU-Pathway Worldwide and BYU-Idaho, where I helped establish a council serving more than 70,000 remote students across multiple countries and time zones.\nYou can read my resume, or look through the projects below."
+  },
+  {
+    "objectID": "index.html#selected-projects",
+    "href": "index.html#selected-projects",
+    "title": "About Me",
+    "section": "Selected Projects",
+    "text": "Selected Projects\n\nEIA Energy Price ETL Pipeline\nAn automated pipeline that pulls US residential electricity prices from the EIA government API, transforms them with pandas, and runs monthly under Apache Airflow. It surfaced a 3.5x price gap between Hawaii and North Dakota — a difference that maps directly onto where home energy storage pays for itself.\nPython · Apache Airflow · REST API · pandas\n\n\nCustomer Profitability Analysis\nA SQL and Python study of 9,994 retail orders that found $17,725 in losses hiding inside the Furniture category, and a customer who spent $25,043 while costing the business $1,980. High sales volume turned out to be a poor measure of customer value.\nMySQL · Python · pandas · matplotlib\n\n\nSuperstore Sales Dashboard\nA four-chart interactive Tableau dashboard covering $2.3M in retail sales across four regions, built to answer where the money is actually being made and lost.\nTableau\n\n\nRetail Sales Exploratory Analysis\nAn exploration of four years of retail orders looking at how discounting affects profit. Orders discounted past 40% lose money consistently, though the correlation of -0.22 says discounting alone does not explain the whole picture.\nPython · pandas · matplotlib · seaborn"
+  },
+  {
+    "objectID": "index.html#elsewhere",
+    "href": "index.html#elsewhere",
+    "title": "About Me",
+    "section": "Elsewhere",
+    "text": "Elsewhere\n\nGitHub\nLinkedIn"
+  },
+  {
+    "objectID": "story_telling.html",
+    "href": "story_telling.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "story_telling.html#title-2-header",
+    "href": "story_telling.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project2.html",
+    "href": "Cleansing_Exploration/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
       "Data Exploration",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Exploration/project3.html",
-    "href": "Cleansing_Exploration/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Exploration",
-      "Project 3"
-    ]
-  },
-  {
-    "objectID": "Cleansing_Projects/project2.html",
-    "href": "Cleansing_Projects/project2.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Data Cleansing",
       "Project 2"
     ]
   },
@@ -267,26 +337,6 @@
     ]
   },
   {
-    "objectID": "exploration.html",
-    "href": "exploration.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
-    "objectID": "exploration.html#title-2-header",
-    "href": "exploration.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics",
-    "crumbs": [
-      "Data Exploration"
-    ]
-  },
-  {
     "objectID": "Full_Stack/project2.html",
     "href": "Full_Stack/project2.html",
     "title": "Client Report - [Insert Project Title]",
@@ -298,70 +348,34 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
-  },
-  {
-    "objectID": "Machine_Learning/project2.html",
-    "href": "Machine_Learning/project2.html",
+    "objectID": "Cleansing_Projects/project2.html",
+    "href": "Cleansing_Projects/project2.html",
     "title": "Client Report - [Insert Project Title]",
     "section": "",
     "text": "Paste in a template\n\n\n\n\n Back to top",
     "crumbs": [
-      "Machine Learning",
+      "Data Cleansing",
       "Project 2"
     ]
   },
   {
-    "objectID": "ml.html",
-    "href": "ml.html",
+    "objectID": "full_stack.html",
+    "href": "full_stack.html",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
-      "Machine Learning"
+      "Full Stack"
     ]
   },
   {
-    "objectID": "ml.html#title-2-header",
-    "href": "ml.html#title-2-header",
+    "objectID": "full_stack.html#title-2-header",
+    "href": "full_stack.html#title-2-header",
     "title": "about me",
     "section": "",
     "text": "MarkDown Basics",
     "crumbs": [
-      "Machine Learning"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project1.html",
-    "href": "Story_Telling/project1.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 1"
-    ]
-  },
-  {
-    "objectID": "Story_Telling/project3.html",
-    "href": "Story_Telling/project3.html",
-    "title": "Client Report - [Insert Project Title]",
-    "section": "",
-    "text": "Paste in a template\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Story Telling",
-      "Project 3"
+      "Full Stack"
     ]
   }
 ]

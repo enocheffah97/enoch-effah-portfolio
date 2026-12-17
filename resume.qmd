@@ -1,89 +1,123 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Enoch Sam Effah's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Enoch Sam Effah
+Data Science student at BYU-Idaho. ETL pipelines, SQL databases, and interactive dashboards.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+Rexburg, ID
+| <a href="mailto:eff20002@byui.edu">eff20002@byui.edu</a>
+| <a href="https://linkedin.com/in/enochsameffah">LinkedIn</a>
+| <a href="https://github.com/enocheffah97">GitHub</a>
 </div>
 
 
-## Currently
+## Professional Summary
 
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Data Science student at BYU-Idaho with experience leading student leadership
+organizations at two universities, and building ETL pipelines, SQL databases,
+and interactive dashboards. Skilled in Python, SQL, and data visualization tools
+such as Power BI and Tableau.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected Dec 2028`
+__Brigham Young University – Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- Bachelor of Science, Data Science
 
 
+## Experience
 
-## Awards
+`Jan 2026 - Present`
+__President, Student Leadership Council__ — BYU-Pathway Worldwide and BYU-Idaho, Rexburg, ID
 
-`2012`
-President, *Royal Society*, London, UK
+- Partnered with the BYU-Pathway Worldwide executive council and Career Success
+  office to establish the Student Leadership Council, serving a 70,000+ remote
+  student population across multiple countries and time zones.
+- Created 8 academic associations supporting an initial population of about
+  4,000 remote students pursuing higher education.
+- Previously served as Assistant Director of Student Leadership at BYU-Idaho,
+  representing student interests in meetings with university administrators and
+  leading the student leadership council, as well as the student leadership
+  ambassador group.
 
-Associate, *French Academy of Science*, Paris, France
+`[ADD DATES]`
+__Internship Processor__ — BYU-Idaho International Office, Rexburg, ID
 
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- [ADD: what you actually do here — volume of internship applications handled per
+  semester, the systems or databases you work in, any tracking or reporting you own]
+- [ADD: a second bullet, ideally one with a number in it]
 
 
-## Occupation
+## Projects
 
-`1600`
-__Royal Mint__, London
+### EIA Energy Price ETL Pipeline
+*Python | Apache Airflow | REST API | pandas*
 
-- Warden
-- Minted coins
+- Built an automated ETL pipeline that extracts US residential electricity price
+  data from the EIA government API, transforms it with pandas, and schedules
+  monthly execution via Apache Airflow.
+- Identified a 3.5x price gap between Hawaii (42.23 cents/kWh) and North Dakota
+  (11.95 cents/kWh), surfacing which states would benefit most from alternative
+  energy storage solutions.
+- Stored the API key outside of source code so credentials never enter version
+  control.
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+### Superstore Sales & Profitability Dashboard
+*Tableau*
 
+- Designed and published a four-chart interactive dashboard analyzing $2.3M in
+  retail sales across 4 regions and 3 product categories.
+- Surfaced that Furniture generates $740K in sales but near-zero profit, and that
+  the Central region carries the worst margin at 7.92% despite outselling the
+  South.
+
+### Customer Profitability SQL + Python Analysis
+*MySQL | Python | pandas | matplotlib*
+
+- Performed advanced SQL analysis on a 9,994-row MySQL database using
+  aggregations, HAVING filters, and GROUP BY queries, identifying $17,725 in
+  losses across Furniture sub-categories.
+- Found that the highest-spending customer ($25,043 in orders) generated a $1,980
+  net loss, showing that sales volume alone is a poor measure of customer value.
+- Connected MySQL directly to Python for live querying, eliminating manual data
+  exports; stored database credentials securely outside of source code.
+
+### Retail Sales Exploratory Data Analysis
+*Python | pandas | matplotlib | seaborn*
+
+- Analyzed 9,994 retail orders (2015–2018) to identify the drivers of
+  profitability across categories, regions, and discount levels.
+- Showed that orders discounted above 40% consistently lose money, and quantified
+  the discount–profit relationship at a correlation of -0.22, indicating other
+  factors are also at work.
+
+
+## Certifications
+
+`In Progress`
+__Google Data Analytics Certificate__ — Coursera
+
+- Google BigQuery, SQL, data processing
+
+`Sep 2025`
+__Analyze Data to Answer Questions__ — Google / Coursera
+
+
+## Skills
+
+__Languages and Libraries:__ Python, pandas, polars, matplotlib, seaborn, SQL, R
+
+__Tools and Platforms:__ Apache Airflow, Tableau, Power BI, MySQL, Git, GitHub,
+Jupyter Notebook, VS Code
+
+__Concepts:__ ETL Pipeline Development, Data Cleaning, Exploratory Data Analysis,
+REST API Integration, Data Visualization
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->

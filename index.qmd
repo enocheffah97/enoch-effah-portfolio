@@ -1,10 +1,51 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "About Me"
+subtitle: "Data Science Portfolio — Enoch Sam Effah"
 ---
 
-# Title 1 Header
-## Title 2 Header
+I am a Data Science student at Brigham Young University–Idaho, working toward a
+career in data engineering. Most of what I build sits on the pipeline side of
+data work: pulling data out of APIs and databases, cleaning it, and getting it
+somewhere a decision can actually be made from it.
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+Alongside school I serve as President of the Student Leadership Council for
+BYU-Pathway Worldwide and BYU-Idaho, where I helped establish a council serving
+more than 70,000 remote students across multiple countries and time zones.
+
+You can read my [resume](resume.qmd), or look through the projects below.
+
+## Selected Projects
+
+### EIA Energy Price ETL Pipeline
+An automated pipeline that pulls US residential electricity prices from the EIA
+government API, transforms them with pandas, and runs monthly under Apache
+Airflow. It surfaced a 3.5x price gap between Hawaii and North Dakota — a
+difference that maps directly onto where home energy storage pays for itself.
+
+*Python · Apache Airflow · REST API · pandas*
+
+### Customer Profitability Analysis
+A SQL and Python study of 9,994 retail orders that found $17,725 in losses
+hiding inside the Furniture category, and a customer who spent $25,043 while
+costing the business $1,980. High sales volume turned out to be a poor measure
+of customer value.
+
+*MySQL · Python · pandas · matplotlib*
+
+### Superstore Sales Dashboard
+A four-chart interactive Tableau dashboard covering $2.3M in retail sales across
+four regions, built to answer where the money is actually being made and lost.
+
+*Tableau*
+
+### Retail Sales Exploratory Analysis
+An exploration of four years of retail orders looking at how discounting affects
+profit. Orders discounted past 40% lose money consistently, though the
+correlation of -0.22 says discounting alone does not explain the whole picture.
+
+*Python · pandas · matplotlib · seaborn*
+
+## Elsewhere
+
+- [GitHub](https://github.com/enocheffah97)
+- [LinkedIn](https://linkedin.com/in/enochsameffah)
